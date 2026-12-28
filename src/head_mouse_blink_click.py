@@ -131,7 +131,8 @@ def main():
                 else:
                     if count_frame >= blink_frame:
                         autopy.mouse.click()
-                        count_frame = 0
+                    # Start over on every blink, so that short natural blinks do not add up to a click
+                    count_frame = 0
 
             cv2.imshow('image', frame)
             key = cv2.waitKey(1)

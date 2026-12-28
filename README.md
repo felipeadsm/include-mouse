@@ -109,7 +109,7 @@ The settings are constants in [`src/head_mouse_blink_click.py`](src/head_mouse_b
 | Setting | Default | Effect |
 |---|---|---|
 | `blink_thresh` | `0.35` | EAR below which the eyes count as closed. Lower it if there are clicks without a blink; raise it if blinks are missed. |
-| `blink_frame` | `4` | Frames with the eyes closed needed for a click. |
+| `blink_frame` | `4` | Consecutive frames with the eyes closed needed for a click. Raise it if natural blinks cause clicks. |
 | `A` | `0.001` | Cursor speed. Higher is faster and less steady. |
 | `pi`, `pf` | `(256, 192)`, `(384, 288)` | Corners of the reference rectangle, for a 640x480 image. A smaller rectangle needs less head movement. |
 

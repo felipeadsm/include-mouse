@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "include-mouse"
-version = "1.0.0"
+version = "2.0.0"
 description = "Hands-free mouse control for accessibility: head movement and blinks, using just a webcam."
 readme = "README.md"
 authors = [{ name = "Felipe Mendonça" }]
@@ -20,4 +20,5 @@ dependencies = [
 include-mouse = "head_mouse_blink_click:main"
 
 [tool.setuptools]
+package-dir = { "" = "src" }
 py-modules = ["face_landmarks", "head_mouse_blink_click"]

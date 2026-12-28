@@ -7,7 +7,8 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
-COPY pyproject.toml README.md face_landmarks.py head_mouse_blink_click.py ./
+COPY pyproject.toml README.md ./
+COPY src ./src
 RUN pip install --no-cache-dir .
 
 # Bake the model into the image, so the container needs no network

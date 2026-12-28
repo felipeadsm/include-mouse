@@ -103,8 +103,8 @@ The model is already in the image and the container runs without network access.
 
 ## Adjusting it to the user
 
-The settings are constants in [`head_mouse_blink_click.py`](head_mouse_blink_click.py). Run
-`python head_mouse_blink_click.py` to try a change without reinstalling.
+The settings are constants in [`src/head_mouse_blink_click.py`](src/head_mouse_blink_click.py). Run
+`python src/head_mouse_blink_click.py` to try a change without reinstalling.
 
 | Setting | Default | Effect |
 |---|---|---|
@@ -117,10 +117,10 @@ The settings are constants in [`head_mouse_blink_click.py`](head_mouse_blink_cli
 
 | File | What it does |
 |---|---|
-| `head_mouse_blink_click.py` | The main program: head movement and blink click. |
-| `face_landmarks.py` | Face landmark detection, shared by all the scripts. |
-| `eyes_position.py` | Experiment: moves the cursor with the iris and shows where the eyes are looking. No click. |
-| `iris_detection.py` | Demo: draws the outline of the eyes and irises. Does not touch the mouse. |
+| `src/head_mouse_blink_click.py` | The main program: head movement and blink click. |
+| `src/face_landmarks.py` | Face landmark detection, shared by all the scripts. |
+| `src/eyes_position.py` | Experiment: moves the cursor with the iris and shows where the eyes are looking. No click. |
+| `src/iris_detection.py` | Demo: draws the outline of the eyes and irises. Does not touch the mouse. |
 
 ## Results
 

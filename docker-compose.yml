@@ -1,0 +1,12 @@
+# Linux with an X11 session only. See "Run with Docker" in the README.
+services:
+  include-mouse:
+    build: .
+    image: include-mouse
+    environment:
+      DISPLAY: ${DISPLAY:-:0}
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix
+    devices:
+      - ${CAMERA_DEVICE:-/dev/video0}:/dev/video0
+    network_mode: none   # the video never leaves the machine
